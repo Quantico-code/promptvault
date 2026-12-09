@@ -1,0 +1,3 @@
+Review this diff for bugs. List each problem on one line, with the file and
+line number. Do not suggest style changes. If you find no bugs, say "no bugs
+found" and stop.
